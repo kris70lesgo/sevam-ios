@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>SEVAM_GATEWAY_URL</key>
+    <string>$(SEVAM_GATEWAY_URL)</string>
+    <key>SEVAM_GATEWAY_REQUIRED</key>
+    <string>$(SEVAM_GATEWAY_REQUIRED)</string>
+    <key>SEVAM_CHECKOUT_ENVIRONMENT</key>
+    <string>$(SEVAM_CHECKOUT_ENVIRONMENT)</string>
+    <key>SEVAM_CHECKOUT_HOSTS</key>
+    <string>$(SEVAM_CHECKOUT_HOSTS)</string>
+    <key>UIAppFonts</key>
+    <array>
+        <string>Fonts/Lexend-Regular.ttf</string>
+        <string>Fonts/Lexend-Medium.ttf</string>
+        <string>Fonts/Lexend-SemiBold.ttf</string>
+        <string>Fonts/Lexend-Bold.ttf</string>
+    </array>
+    <key>NSLocationWhenInUseUsageDescription</key>
+    <string>Sevam uses your location to find serviceable hubs near you.</string>
+    <key>UIApplicationSceneManifest</key>
+    <dict>
+        <key>UIApplicationSupportsMultipleScenes</key><false/>
+        <key>UISceneConfigurations</key>
+        <dict><key>UIWindowSceneSessionRoleApplication</key><array><dict>
+            <key>UISceneConfigurationName</key><string>Sevam</string>
+            <key>UISceneDelegateClassName</key><string>$(PRODUCT_MODULE_NAME).ProntoSceneDelegate</string>
+        </dict></array></dict>
+    </dict>
+	<key>UIViewControllerBasedStatusBarAppearance</key>
+	<true/>
+	<key>UIStatusBarStyle</key>
+	<string>UIStatusBarStyleLightContent</string>
+</dict>
+</plist>

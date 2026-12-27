@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "top-services.png",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

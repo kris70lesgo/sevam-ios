@@ -1,0 +1,51 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 60;
+	objects = {
+        C30000000000000000000001 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Pronto/SevamGateway.swift; sourceTree = "<group>"; };
+        C30000000000000000000002 = {isa = PBXBuildFile; fileRef = C30000000000000000000001; };
+        C30000000000000000000003 = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Config/Sevam.xcconfig; sourceTree = "<group>"; };
+
+
+        B20000000000000000000001 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProntoCloneUITests/ProntoCloneUITests.swift; sourceTree = "<group>"; };
+        B20000000000000000000002 = {isa = PBXBuildFile; fileRef = B20000000000000000000001; };
+        B20000000000000000000003 = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; path = ProntoCloneUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+        B20000000000000000000004 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (B20000000000000000000002,); runOnlyForDeploymentPostprocessing = 0; };
+        B20000000000000000000005 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+        B20000000000000000000006 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+        B20000000000000000000007 = {isa = PBXNativeTarget; buildConfigurationList = B20000000000000000000008; buildPhases = (B20000000000000000000004, B20000000000000000000005, B20000000000000000000006,); buildRules = (); dependencies = (B2000000000000000000000B,); name = ProntoCloneUITests; productName = ProntoCloneUITests; productReference = B20000000000000000000003; productType = "com.apple.product-type.bundle.ui-testing"; };
+        B20000000000000000000008 = {isa = XCConfigurationList; buildConfigurations = (B20000000000000000000009, B2000000000000000000000A,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Debug; };
+        B2000000000000000000000B = {isa = PBXTargetDependency; target = A10000000000000000000006; targetProxy = B2000000000000000000000C; };
+        B2000000000000000000000C = {isa = PBXContainerItemProxy; containerPortal = A10000000000000000000007; proxyType = 1; remoteGlobalIDString = A10000000000000000000006; remoteInfo = ProntoClone; };
+        B20000000000000000000009 = {isa = XCBuildConfiguration; buildSettings = {GENERATE_INFOPLIST_FILE = YES; PRODUCT_BUNDLE_IDENTIFIER = com.example.ProntoCloneUITests; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = 1; TEST_TARGET_NAME = ProntoClone; IPHONEOS_DEPLOYMENT_TARGET = 17.0; }; name = Debug; };
+        B2000000000000000000000A = {isa = XCBuildConfiguration; buildSettings = {GENERATE_INFOPLIST_FILE = YES; PRODUCT_BUNDLE_IDENTIFIER = com.example.ProntoCloneUITests; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = 1; TEST_TARGET_NAME = ProntoClone; IPHONEOS_DEPLOYMENT_TARGET = 17.0; }; name = Release; };
+
+		A10000000000000000000017 = {isa = PBXBuildFile; fileRef = A10000000000000000000018; };
+		A10000000000000000000018 = {isa = PBXFileReference; lastKnownFileType = folder; path = Pronto/VerifiedMotion; sourceTree = "<group>"; };
+		A10000000000000000000001 = {isa = PBXBuildFile; fileRef = A10000000000000000000002; };
+		A10000000000000000000015 = {isa = PBXBuildFile; fileRef = A10000000000000000000016; };
+		A10000000000000000000016 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Pronto/ProntoLocalAPI.swift; sourceTree = "<group>"; };
+		A10000000000000000000011 = {isa = PBXBuildFile; fileRef = A10000000000000000000012; };
+		A10000000000000000000013 = {isa = PBXBuildFile; fileRef = A10000000000000000000014; };
+		A10000000000000000000014 = {isa = PBXFileReference; lastKnownFileType = folder; path = Pronto/Fonts; sourceTree = "<group>"; };
+		A10000000000000000000002 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProntoCloneApp.swift; sourceTree = "<group>"; };
+		A10000000000000000000012 = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = ProntoClone/Assets.xcassets; sourceTree = "<group>"; };
+		A10000000000000000000003 = {isa = PBXFileReference; lastKnownFileType = wrapper.application; path = ProntoClone.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A10000000000000000000004 = {isa = PBXGroup; children = (B20000000000000000000001, A10000000000000000000002, A10000000000000000000016, A10000000000000000000012, A10000000000000000000014, A10000000000000000000018, C30000000000000000000001, C30000000000000000000003,); sourceTree = "<group>"; };
+		A10000000000000000000005 = {isa = PBXGroup; children = (B20000000000000000000003, A10000000000000000000004, A10000000000000000000003,); sourceTree = "<group>"; };
+		A10000000000000000000006 = {isa = PBXNativeTarget; buildConfigurationList = A10000000000000000000009; buildPhases = (A1000000000000000000000A, A1000000000000000000000B, A1000000000000000000000C,); buildRules = (); dependencies = (); name = ProntoClone; productName = ProntoClone; productReference = A10000000000000000000003; productType = "com.apple.product-type.application"; };
+		A10000000000000000000007 = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 2730; TargetAttributes = {A10000000000000000000006 = {CreatedOnToolsVersion = 27.3; }; }; }; buildConfigurationList = A10000000000000000000008; compatibilityVersion = "Xcode 16.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base,); mainGroup = A10000000000000000000005; productRefGroup = A10000000000000000000005; projectDirPath = ""; projectRoot = ""; targets = (A10000000000000000000006, B20000000000000000000007,); };
+		A10000000000000000000008 = {isa = XCConfigurationList; buildConfigurations = (A1000000000000000000000D, A1000000000000000000000E,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		A10000000000000000000009 = {isa = XCConfigurationList; buildConfigurations = (A1000000000000000000000F, A10000000000000000000010,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		A1000000000000000000000A = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A10000000000000000000001, A10000000000000000000015, C30000000000000000000002,); runOnlyForDeploymentPostprocessing = 0; };
+		A1000000000000000000000B = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		A1000000000000000000000C = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (A10000000000000000000011, A10000000000000000000013, A10000000000000000000017,); runOnlyForDeploymentPostprocessing = 0; };
+		A1000000000000000000000D = {isa = XCBuildConfiguration; buildSettings = {CLANG_ENABLE_MODULES = YES; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; }; name = Debug; };
+		A1000000000000000000000E = {isa = XCBuildConfiguration; buildSettings = {CLANG_ENABLE_MODULES = YES; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; }; name = Release; };
+		A1000000000000000000000F = {isa = XCBuildConfiguration; baseConfigurationReference = C30000000000000000000003; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_STYLE = Automatic; DEVELOPMENT_TEAM = J4ALK8XHGD; CURRENT_PROJECT_VERSION = 561; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_FILE = Pronto/Info.plist; INFOPLIST_KEY_CFBundleDisplayName = Sevam; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; IPHONEOS_DEPLOYMENT_TARGET = 17.0; MARKETING_VERSION = 1.6.4; PRODUCT_BUNDLE_IDENTIFIER = com.example.ProntoClone; PRODUCT_NAME = "$(TARGET_NAME)"; ENABLE_DEBUG_DYLIB = NO; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = 1; }; name = Debug; };
+		A10000000000000000000010 = {isa = XCBuildConfiguration; baseConfigurationReference = C30000000000000000000003; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_STYLE = Automatic; DEVELOPMENT_TEAM = J4ALK8XHGD; CURRENT_PROJECT_VERSION = 561; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_FILE = Pronto/Info.plist; INFOPLIST_KEY_CFBundleDisplayName = Sevam; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; IPHONEOS_DEPLOYMENT_TARGET = 17.0; MARKETING_VERSION = 1.6.4; PRODUCT_BUNDLE_IDENTIFIER = com.example.ProntoClone; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = 1; }; name = Release; };
+	};
+	rootObject = A10000000000000000000007;
+}

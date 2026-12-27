@@ -1,0 +1,8 @@
+// Copy to Sevam.local.xcconfig and replace the example URL.
+// The slash variable keeps Xcode from treating // as a comment in the URL.
+SEVAM_SLASH = /
+SEVAM_GATEWAY_URL = https:$(SEVAM_SLASH)$(SEVAM_SLASH)gateway.example.com
+SEVAM_GATEWAY_REQUIRED = YES
+SEVAM_CHECKOUT_ENVIRONMENT = test
+// Live mode requires an explicit verified Razorpay host. Test mode defaults to rzp.io.
+// SEVAM_CHECKOUT_HOSTS = rzp.io

@@ -1,0 +1,7 @@
+// Public application configuration. Never place provider credentials here.
+SEVAM_GATEWAY_URL =
+SEVAM_GATEWAY_REQUIRED = NO
+SEVAM_CHECKOUT_ENVIRONMENT = disabled
+SEVAM_CHECKOUT_HOSTS =
+
+#include? "Sevam.local.xcconfig"
